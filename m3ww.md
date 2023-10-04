@@ -12,6 +12,11 @@ yay -S cava lexend-fonts-git geticons gojq gtklock gtklock-playerctl-module gtkl
 # Add user to `video` group
 sudo usermod -aG video <USERNAME>
 ```
+- Copy these
+    - `.config`, `.local` to your home folder
+    - Folders in `.local/share/icons` to your `/usr/share/icons`
+    - Stuff in `Import manually` folder if you need them
+
 - Optional
    - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
      - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
