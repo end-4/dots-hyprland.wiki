@@ -10,7 +10,7 @@ sudo pacman -S bc blueberry bluez boost boost-libs cliphist coreutils curl findu
 # AUR packages - installation with yay
 yay -S cava lexend-fonts-git geticons gojq gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git python-material-color-utilities python-pywal python-desktop-entry-lib python-poetry python-build python-pillow swww ttf-material-symbols-git wlogout
 # Add user to `video` group
-sudo usermod -aG video <USERNAME>
+sudo usermod -aG video $(whoami)
 ```
 - Copy these
     - `.config`, `.local` to your home folder
