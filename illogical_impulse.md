@@ -1,9 +1,11 @@
 ## Description
-
+- Powered by [AGS](https://github.com/Aylur/ags/), which is configured using GJS, allowing us to create more complex widgets compared to EWW. Here are some features that utilize this flexibility:
+  - Drag and drop windows in Overview widget to move to different workspaces
+  - Non-hacky and more responsive keyboard controls in widgets
 ## Installation
 - Get packages and add user to `video` group
 ```
-yay -S brightnessctl coreutils curl fish fuzzel gnome-control-center gnome-keyring grim nlohmann-json plasma-browser-integration playerctl polkit-gnome ripgrep slurp xorg-xrandr wget wireplumber yad tesseract aylurs-gtk-shell-git cava gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-material-symbols-git
+yay -S brightnessctl coreutils curl fish fuzzel gnome-control-center gnome-keyring grim nlohmann-json plasma-browser-integration playerctl polkit-gnome ripgrep slurp xorg-xrandr wget wireplumber tesseract yad ydotool aylurs-gtk-shell-git cava gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-material-symbols-git
 sudo usermod -aG video $(whoami)
 ```
 - Copy these
