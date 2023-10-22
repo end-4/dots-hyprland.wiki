@@ -5,7 +5,7 @@
 ## Installation
 - Get packages and add user to `video` group
 ```
-yay -S brightnessctl coreutils curl fish fuzzel gnome-control-center gnome-keyring grim nlohmann-json plasma-browser-integration playerctl polkit-gnome ripgrep sassc slurp xorg-xrandr wget wireplumber tesseract yad ydotool adw-gtk3-git aylurs-gtk-shell-git cava gojq gradience-git gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-jetbrains-mono-nerd ttf-material-symbols-git
+yay -S brightnessctl coreutils curl fish fuzzel gnome-control-center gnome-keyring grim nlohmann-json plasma-browser-integration playerctl polkit-gnome ripgrep sassc slurp swayidle xorg-xrandr wget wireplumber tesseract yad ydotool adw-gtk3-git aylurs-gtk-shell-git cava gojq gradience-git gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-jetbrains-mono-nerd ttf-material-symbols-git
 sudo usermod -aG video $(whoami)
 ```
 - Copy these
