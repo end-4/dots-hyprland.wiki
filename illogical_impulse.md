@@ -11,7 +11,6 @@ sudo usermod -aG input $(whoami)  # same for this
 ```
 - Copy these
     - `.config`, `.local` to your home folder
-    - Folders in `.local/share/icons` to your `/usr/share/icons`
     - Stuff in `Import manually` folder if you need them
 
 - Optional
