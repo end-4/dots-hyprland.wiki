@@ -5,7 +5,7 @@
 ## Installation
 - Get packages and add user to `video` group
 ```
-yay -S brightnessctl coreutils curl fish fuzzel gnome-control-center gnome-keyring grim nlohmann-json plasma-browser-integration playerctl polkit-gnome ripgrep sassc slurp swayidle xorg-xrandr wget wireplumber tesseract yad ydotool adw-gtk3-git aylurs-gtk-shell-git cava gojq gradience-git gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-jetbrains-mono-nerd ttf-material-symbols-git wlogout
+yay -S brightnessctl coreutils curl fish foot fuzzel gnome-control-center gnome-keyring grim nlohmann-json plasma-browser-integration playerctl polkit-gnome ripgrep sassc slurp swayidle xorg-xrandr wget wireplumber tesseract yad ydotool adw-gtk3-git aylurs-gtk-shell-git cava gojq gradience-git gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-jetbrains-mono-nerd ttf-material-symbols-git wlogout
 sudo usermod -aG video $(whoami)  # if this somehow doesn't work, just replace "$(whoami)" with your username
 sudo usermod -aG input $(whoami)  # same for this
 ```
