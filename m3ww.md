@@ -20,13 +20,3 @@ sudo usermod -aG video $(whoami)
      - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
      - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
 
-## Design explanation
-- This is just to save some time in case people ask
-- I don't expect you to read all this unless you're a nerd who has already read [Material Design 3 guidelines](https://m3.material.io/)
-### Shapes
-- Rounding
-  - Rounding makes the interface feel natural
-  - 20px is a very reasonable rounding as it aligns well with the circular Close button of GTK apps
-- Blur
-  - It should not affect readability of apps, while providing a subtle wallpaper tint.
-  - A large blur radius is used to ensure the above.
