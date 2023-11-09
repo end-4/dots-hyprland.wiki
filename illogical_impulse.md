@@ -14,6 +14,9 @@ sudo usermod -aG input $(whoami)  # same for this
     - Stuff in `Import manually` folder if you need them
 
 - Optional
-   - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
-     - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
-     - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
+  - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
+    - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
+    - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
+  - Optimization
+    - I recommend the XanMod kernel. Makes menus not laggy, at least for me
+  
