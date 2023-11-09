@@ -1,6 +1,6 @@
 ## Description
 - Powered by [AGS](https://github.com/Aylur/ags/), which is configured using GJS, allowing us to create more complex widgets compared to EWW. Here are some features that utilize this flexibility:
-  - Drag and drop windows in Overview widget to move to different workspaces
+  - Swipe to dismiss notifications
   - Non-hacky and more responsive keyboard controls in widgets
 ## Installation
 - Get packages and add user to `video` group
