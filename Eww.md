@@ -7,7 +7,7 @@
 | Login shell  | bash/zsh | fish | It's okay to use fish in a terminal - that's what I do |
 
  ## Setup
- - This eww config only works properly in `~/.config/eww`
+ - eww configs only work properly in `~/.config/eww`
  - Start eww with `eww daemon`
  - To open top bar: `eww open bar`
  - To open the Windows bar: `eww open winbar` (`windoes`/`hybrid` branch)
