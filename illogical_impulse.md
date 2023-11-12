@@ -23,8 +23,8 @@ sudo usermod -aG input $(whoami)  # same for this
   - Media: 
     - Top-right corner
       - Middle-click to play/pause media, Right-click for next track
-      - Click the music pill for a freaking cool controls window
       - Scroll to change volume
+    - Click the music pill for a controls window
   - Brightness: Scroll top-left corner
   - Launcher: Middle-click workspace widget
   - Virtual keyboard: Right-click workspace widget
