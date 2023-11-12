@@ -17,6 +17,14 @@ sudo usermod -aG input $(whoami)  # same for this
   - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
     - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
     - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
-  - Optimization
-    - I recommend the XanMod kernel. Makes menus not laggy, at least for me
-  
+## Usage
+- For a (fancy) list of keybinds, hit `Super`+`/`
+- Bar controls:
+  - Media: 
+    - Top-right corner
+      - Middle-click to play/pause media, Right-click for next track
+      - Click the music pill for a freaking cool controls window
+      - Scroll to change volume
+  - Brightness: Scroll top-left corner
+  - Launcher: Middle-click workspace widget
+  - Virtual keyboard: Right-click workspace widget
