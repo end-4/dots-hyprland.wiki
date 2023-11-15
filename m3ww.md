@@ -16,6 +16,7 @@ sudo usermod -aG video $(whoami)
     - Stuff in `Import manually` folder if you need them
 
 - Optional
+   - Note: If you don't need multiple keyboard layouts, comment out anything related to ibus in `~/.config/hypr/execs.conf`. In case you do, you might want to use fcitx5 instead.
    - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
      - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
      - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
