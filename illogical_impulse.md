@@ -17,6 +17,12 @@ sudo usermod -aG input $(whoami)  # same for this
   - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
     - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
     - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
+
+## Steps for troubleshooting
+- Hit Super+T for terminal
+- Restart AGS: `pkill ags; ags`
+- Use some common sense. If you can't figure out, open an issue and I'll try to help.
+
 ## Usage
 - For a (fancy) list of keybinds, hit `Super`+`/`
 - Bar controls:
