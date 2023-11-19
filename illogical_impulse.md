@@ -26,6 +26,7 @@ meson install -C build   # When asked to use sudo, make sure you say yes
   - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
     - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
     - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
+  - Note: Recommended GTK font size: 11pt. All sizes should work, but this works best. I'll fix this later.
 
 ## Steps for troubleshooting
 - Hit Super+T for terminal
