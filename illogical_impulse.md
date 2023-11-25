@@ -3,6 +3,7 @@
   - Swipe to dismiss notifications
   - Non-hacky and more responsive keyboard controls in widgets
 ## Installation
+- [New] There's now an `install.sh` script that does all the stuff below for you! Feedback on it is appreciated!
 - Get packages and add user to `video` and `input` group
 ```
 yay -S brightnessctl coreutils curl fish foot fuzzel gjs gnome-bluetooth-3.0 gnome-control-center gnome-keyring gobject-introspection grim gtk3 gtk-layer-shell libdbusmenu-gtk3 meson networkmanager nlohmann-json npm plasma-browser-integration playerctl polkit-gnome python-pywal ripgrep sassc slurp swayidle typescript upower xorg-xrandr webp-pixbuf-loader wget wireplumber tesseract yad ydotool adw-gtk3-git cava gojq gradience-git gtklock gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-material-symbols-variable-git ttf-space-mono-nerd ttf-jetbrains-mono-nerd wlogout
