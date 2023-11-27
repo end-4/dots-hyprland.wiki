@@ -10,7 +10,7 @@ yay -S brightnessctl coreutils curl fish foot fuzzel gjs gnome-bluetooth-3.0 gno
 sudo usermod -aG video $(whoami)  # if this somehow doesn't work, just replace "$(whoami)" with your username
 sudo usermod -aG input $(whoami)  # same for this
 ```
-- Install AGS manually (i'm not sure whether the aur package works at all times)
+- Install AGS **FROM SOURCE** (the AUR package is NOT up-to-date)
 ```
 cd Downloads   # Let's not trash your home folder
 git clone --recursive https://github.com/Aylur/ags.git
