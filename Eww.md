@@ -1,4 +1,12 @@
-- (yes I've spent too much time on this)
+> [!WARNING]
+> My Eww configs are no longer maintained. I recommend against using them
+
+# Installation
+- Dependencies: See branch-specific dependency list
+- Copy these
+    - `.config`, `.local` to your home folder
+    - Folders in `.local/share/icons` to your `/usr/share/icons`
+    - Stuff in `Import manually` folder if you need them
 
  ## Performance
 |  ⌄  | Do use | Not recommended | Notes                 |
