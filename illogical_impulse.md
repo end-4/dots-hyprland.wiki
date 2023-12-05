@@ -37,10 +37,14 @@ meson install -C build   # When asked to use sudo, make sure you say yes
   - Note: Recommended GTK font size: 11pt. All sizes should work, but this works best. I'll fix this later.
   - See if you're interested in anythin in the `Import manually` folder
 
+---
+
 ## Steps for troubleshooting
 - Hit Super+T for terminal
 - Restart AGS: `pkill ags; ags`
 - Use some common sense. If you can't figure out, open an issue and I'll try to help.
+
+---
 
 ## Usage
 - For a (fancy) list of keybinds, hit `Super`+`/`
