@@ -6,7 +6,7 @@
 > [!IMPORTANT]
 > - My config only provides user-level customization and is NOT a complete solution for a fresh install. You have to set up network, bluetooth, nvidia stuff, etc. and other stuff yourself! 
 > - I personally use (and highly recommend) EndeavourOS GNOME to not have to deal with all that hassle.
-#### [New] Automated installation (Arch(-based) Linux only)
+#### Automated installation (Arch(-based) Linux only)
 - There's now an `install.sh` script that does all the stuff below for you (except optional, non-commandline stuff). Feedback on it is appreciated!
 - Download the [illogical-impulse](https://github.com/end-4/dots-hyprland/tree/illogical-impulse) branch with the green button on GitHub
 - Extract and enter the repo
