@@ -30,12 +30,15 @@ meson install -C build   # When asked to use sudo, make sure you say yes
 - Download the [illogical-impulse](https://github.com/end-4/dots-hyprland/tree/illogical-impulse) branch with the green button on GitHub and copy these
     - `.config`, `.local` to your home folder
 
+- Press `Ctrl`+`Super`+`T` and select a picture for wallpaper
+- Press `Super`+`/` for a list of keybinds. Have fun!
+
 - Optional
   - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
     - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
     - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
   - Note: Recommended GTK font size: 11pt. All sizes should work, but this works best. I'll fix this later.
-  - See if you're interested in anythin in the `Import manually` folder
+  - See if you're interested in anything in the `Import manually` folder
 
 ---
 
