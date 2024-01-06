@@ -2,42 +2,45 @@
 - Powered by [AGS](https://github.com/Aylur/ags/), which is configured using GJS, allowing us to create more complex widgets compared to EWW. Here are some features that utilize this flexibility:
   - Swipe to dismiss notifications
   - Non-hacky and more responsive keyboard controls in widgets
+
 ## Installation
 > [!IMPORTANT]
 > - My config only provides user-level customization and is NOT a complete solution for a fresh install. You have to set up network, bluetooth, nvidia stuff, etc. and other stuff yourself
 > - I personally use (and highly recommend) EndeavourOS GNOME to not have to deal with all that hassle. Though you can use regular Arch just fine. If your distro isn't Arch(-based), you'll have to figure out the equivalents of packages below
+
 #### Automated installation (Arch distros only)
 - Clone, checkout this branch, then run install script:
-```bash
-cd ~/Downloads   # Let's not trash your home folder
-git clone https://github.com/end-4/dots-hyprland.git
-cd dots-hyprland && git checkout illogical-impulse
-./install.sh
-```
+  ```bash
+  cd ~/Downloads   # Let's not trash your home folder
+  git clone https://github.com/end-4/dots-hyprland.git
+  cd dots-hyprland && git checkout illogical-impulse
+  ./install.sh
+  ```
+
 #### Manual installation
 - Get packages and add user to `video` and `input` group
-```bash
-yay -S blueberry brightnessctl coreutils curl fish foot fuzzel gjs gnome-bluetooth-3.0 gnome-control-center gnome-keyring gobject-introspection grim gtk3 gtk-layer-shell libdbusmenu-gtk3 meson networkmanager npm plasma-browser-integration playerctl polkit-gnome python-pywal ripgrep sassc slurp starship swayidle typescript upower xorg-xrandr webp-pixbuf-loader wget wireplumber wl-clipboard tesseract yad ydotool adw-gtk3-git cava gojq gradience-git gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git hyprpicker-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-material-symbols-variable-git ttf-space-mono-nerd swaylock-effects-git ttf-jetbrains-mono-nerd wayland-idle-inhibitor-git wlogout wlsunset-git
-sudo usermod -aG video $(whoami)  # if this somehow doesn't work, just replace "$(whoami)" with your username
-sudo usermod -aG input $(whoami)  # same for this
-```
+  ```bash
+  yay -S blueberry brightnessctl coreutils curl fish foot fuzzel gjs gnome-bluetooth-3.0 gnome-control-center gnome-keyring gobject-introspection grim gtk3 gtk-layer-shell libdbusmenu-gtk3 meson networkmanager npm plasma-browser-integration playerctl polkit-gnome python-pywal ripgrep sassc slurp starship swayidle typescript upower xorg-xrandr webp-pixbuf-loader wget wireplumber wl-clipboard tesseract yad ydotool adw-gtk3-git cava gojq gradience-git gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git hyprpicker-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-material-symbols-variable-git ttf-space-mono-nerd swaylock-effects-git ttf-jetbrains-mono-nerd wayland-idle-inhibitor-git wlogout wlsunset-git
+  sudo usermod -aG video $(whoami)  # if this somehow doesn't work, just replace "$(whoami)" with your username
+  sudo usermod -aG input $(whoami)  # same for this
+  ```
 - Install AGS **FROM SOURCE** (the AUR package is NOT up-to-date)
-```bash
-cd ~/Downloads   # Let's not trash your home folder
-git clone --recursive https://github.com/Aylur/ags.git
-cd ags
-npm install
-meson setup build
-meson install -C build   # When asked to use sudo, make sure you say yes
-```
+  ```bash
+  cd ~/Downloads   # Let's not trash your home folder
+  git clone --recursive https://github.com/Aylur/ags.git
+  cd ags
+  npm install
+  meson setup build
+  meson install -C build   # When asked to use sudo, make sure you say yes
+  ```
 - Clone and checkout this branch
-```bash
-cd ~/Downloads   # Let's not trash your home folder
-git clone https://github.com/end-4/dots-hyprland.git
-cd dots-hyprland && git checkout illogical-impulse
-```
+  ```bash
+  cd ~/Downloads   # Let's not trash your home folder
+  git clone https://github.com/end-4/dots-hyprland.git
+  cd dots-hyprland && git checkout illogical-impulse
+  ```
 - Copy `.config`, `.local` to your home folder (review before doing this or you might have your own config files undesirably overwritten)
-- Get started by using these keybinds
+- Get started with these keybinds
   - Press `Ctrl`+`Super`+`T` and select a picture for wallpaper
   - Press `Super`+`/` for a list of keybinds. Have fun!
 
