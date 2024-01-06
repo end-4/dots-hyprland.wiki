@@ -57,9 +57,9 @@ cd dots-hyprland && git checkout illogical-impulse
 ---
 
 ## Usage
-- For a (fancy) list of keybinds, hit `Super`+`/`
-- **just play around with it a bit and click everywhere ;) the following is just cool non-obvious stuff**
-#### Overview/launcher [ press Win to open ]
+- For a list of keybinds, hit `Super`+`/`
+- just play around with it a bit and click everywhere ;) this just documents some non-obvious stuff
+#### Overview/launcher [ press `Super` to open ]
   - **Windows**
     - Drag to move them to different workspaces
     - Right-click for a few options
