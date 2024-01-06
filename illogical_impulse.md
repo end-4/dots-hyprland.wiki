@@ -4,22 +4,25 @@
   - Non-hacky and more responsive keyboard controls in widgets
 ## Installation
 > [!IMPORTANT]
-> - My config only provides user-level customization and is NOT a complete solution for a fresh install. You have to set up network, bluetooth, nvidia stuff, etc. and other stuff yourself! 
-> - I personally use (and highly recommend) EndeavourOS GNOME to not have to deal with all that hassle.
-#### Automated installation (Arch(-based) Linux only)
-- There's now an `install.sh` script that does all the stuff below for you (except optional, non-commandline stuff). Feedback on it is appreciated!
-- Download the [illogical-impulse](https://github.com/end-4/dots-hyprland/tree/illogical-impulse) branch with the green button on GitHub
-- Extract and enter the repo
-- Run `install.sh`
+> - My config only provides user-level customization and is NOT a complete solution for a fresh install. You have to set up network, bluetooth, nvidia stuff, etc. and other stuff yourself
+> - I personally use (and highly recommend) EndeavourOS GNOME to not have to deal with all that hassle. Though you can use regular Arch just fine. If your distro isn't Arch(-based), you'll have to figure out the equivalents of packages below
+#### Automated installation (Arch distros only)
+- Clone, checkout this branch, then run install script:
+```bash
+cd ~/Downloads   # Let's not trash your home folder
+git clone https://github.com/end-4/dots-hyprland.git
+cd dots-hyprland && git checkout illogical-impulse
+./install.sh
+```
 #### Manual installation
 - Get packages and add user to `video` and `input` group
-```
+```bash
 yay -S blueberry brightnessctl coreutils curl fish foot fuzzel gjs gnome-bluetooth-3.0 gnome-control-center gnome-keyring gobject-introspection grim gtk3 gtk-layer-shell libdbusmenu-gtk3 meson networkmanager npm plasma-browser-integration playerctl polkit-gnome python-pywal ripgrep sassc slurp starship swayidle typescript upower xorg-xrandr webp-pixbuf-loader wget wireplumber wl-clipboard tesseract yad ydotool adw-gtk3-git cava gojq gradience-git gtklock-playerctl-module gtklock-powerbar-module gtklock-userinfo-module hyprland-git hyprpicker-git lexend-fonts-git python-material-color-utilities python-pywal python-poetry python-build python-pillow swww ttf-material-symbols-variable-git ttf-space-mono-nerd swaylock-effects-git ttf-jetbrains-mono-nerd wayland-idle-inhibitor-git wlogout wlsunset-git
 sudo usermod -aG video $(whoami)  # if this somehow doesn't work, just replace "$(whoami)" with your username
 sudo usermod -aG input $(whoami)  # same for this
 ```
 - Install AGS **FROM SOURCE** (the AUR package is NOT up-to-date)
-```
+```bash
 cd ~/Downloads   # Let's not trash your home folder
 git clone --recursive https://github.com/Aylur/ags.git
 cd ags
@@ -27,25 +30,29 @@ npm install
 meson setup build
 meson install -C build   # When asked to use sudo, make sure you say yes
 ```
-- Download the [illogical-impulse](https://github.com/end-4/dots-hyprland/tree/illogical-impulse) branch with the green button on GitHub and copy these
-    - `.config`, `.local` to your home folder
-
-- Press `Ctrl`+`Super`+`T` and select a picture for wallpaper
-- Press `Super`+`/` for a list of keybinds. Have fun!
+- Clone and checkout this branch
+```bash
+cd ~/Downloads   # Let's not trash your home folder
+git clone https://github.com/end-4/dots-hyprland.git
+cd dots-hyprland && git checkout illogical-impulse
+```
+- Copy `.config`, `.local` to your home folder (review before doing this or you might have your own config files undesirably overwritten)
+- Get started by using these keybinds
+  - Press `Ctrl`+`Super`+`T` and select a picture for wallpaper
+  - Press `Super`+`/` for a list of keybinds. Have fun!
 
 - Optional
+  - See if you're interested in anything in the `Import manually` folder
   - If you want media thumbnail from your browser to be shown, get the "Plasma browser integration" extension
     - For [Chromium](https://chrome.google.com/webstore/detail/plasma-integration/cimiefiiaegbelhefglklhhakcgmhkai)
     - For [Firefox](https://addons.mozilla.org/en-US/firefox/addon/plasma-integration/)
-  - Note: Recommended GTK font size: 11pt. All sizes should work, but this works best. I'll fix this later.
-  - See if you're interested in anything in the `Import manually` folder
 
 ---
 
 ## Steps for troubleshooting
 - Hit Super+T for terminal
 - Restart AGS: `pkill ags; ags`
-- Use some common sense. If you can't figure out, open an issue and I'll try to help.
+- Use some common sense. If you can't figure out, open an issue/discussion and I'll try to help.
 
 ---
 
