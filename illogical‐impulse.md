@@ -81,7 +81,7 @@
     - Top-right corner
       - Middle-click to play/pause media, Right-click for next track
       - Scroll to change volume
-      - Click the music pill for a controls window
+    - Click the music pill for a controls window
   - Brightness: Scroll top-left corner
   - Launcher: Middle-click workspace widget
   - Virtual keyboard: Right-click workspace widget
