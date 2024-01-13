@@ -5,7 +5,7 @@
 
 ## Installation
 > [!IMPORTANT]
-> - My config only provides user-level customization and is NOT a complete solution for a fresh install. You have to set up network, bluetooth, nvidia stuff, etc. and other stuff yourself
+> - My config only provides user-level customization and is NOT a complete solution for a fresh install. You have to set up network, bluetooth, nvidia stuff, etc. yourself
 > - I personally use (and highly recommend) EndeavourOS GNOME to not have to deal with all that hassle. Though you can use regular Arch just fine. If your distro isn't Arch(-based), you'll have to figure out the equivalents of packages below
 
 #### Automated installation (Arch distros only)
