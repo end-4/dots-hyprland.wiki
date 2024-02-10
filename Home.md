@@ -1,3 +1,1 @@
-# end_4's Hyprland dotfiles - Wiki
-
-- Look at stuff on the sidebar
+Migrated to https://end-4.github.io/dots-hyprland-wiki/en/
